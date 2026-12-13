@@ -196,3 +196,9 @@ address{font-style:normal;line-height:1.6}
 .visit-hours .opening-hours{font-size:14px;line-height:1.48}
 .visit-hours .hours-note{margin-top:11px}
 @media(max-width:355px){.info-rail .opening-hours div{grid-template-columns:1fr;gap:0}.info-rail .opening-hours{gap:6px}}
+
+
+.ig-reels{margin-block:-10px clamp(61px,8vw,108px)}
+.ig-reels-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.ig-reel-card .ig-post-panel iframe{width:min(100%,365px);height:auto;aspect-ratio:9/20;min-height:550px;max-height:805px;margin-inline:auto}
+@media(max-width:780px){.ig-reels-grid{grid-template-columns:1fr}}
