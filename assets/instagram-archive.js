@@ -4,12 +4,13 @@ for (const toggle of document.querySelectorAll('.ig-post-toggle')) {
   const panel = document.getElementById(toggle.getAttribute('aria-controls'));
   const source = toggle.dataset.igSrc;
   const label = toggle.dataset.igLabel;
-  if (!panel || !label || !/^https:\/\/www\.instagram\.com\/p\/[A-Za-z0-9_-]+\/embed\/$/.test(source || '')) continue;
+  const type = toggle.dataset.igKind === 'reel' ? 'reel' : 'image';
+  if (!panel || !label || !/^https:\/\/www\.instagram\.com\/(?:p|reel)\/[A-Za-z0-9_-]+\/embed\/$/.test(source || '')) continue;
 
   const setOpen = (opening) => {
     if (opening) {
       const frame = document.createElement('iframe');
-      frame.title = `Instagram image: ${label}`;
+      frame.title = `Instagram ${type}: ${label}`;
       frame.referrerPolicy = 'no-referrer';
       frame.src = source;
       panel.replaceChildren(frame);
@@ -18,7 +19,7 @@ for (const toggle of document.querySelectorAll('.ig-post-toggle')) {
     }
     panel.hidden = !opening;
     toggle.setAttribute('aria-expanded', String(opening));
-    const action = opening ? 'Hide Instagram image' : 'Show Instagram image';
+    const action = `${opening ? 'Hide' : 'Show'} Instagram ${type}`;
     toggle.textContent = action;
     toggle.setAttribute('aria-label', `${action}: ${label}`);
   };
