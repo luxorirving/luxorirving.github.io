@@ -39,3 +39,10 @@ HTML files keep the same GitHub Pages extensionless routing convention as the pr
 ### Updating events
 
 Each holiday event uses a dated flyer and Central Time ISO start/end values, including the next morning. The Home teaser hides each event after its end, then hides itself when none remain. The Events page becomes an archive and hides event-only reservation actions after the cutoff; fresh HTML without JavaScript shows the dates and labels reservations as event-only. Keep the normal venue phone separate from this holiday event line. Add upcoming events only after the organizer or venue owner confirms details and supplies approved media.
+
+
+### Eventbrite booking links
+
+Publish only date-specific links verified as public on Eventbrite. The recurring Friday/Saturday schedule is independent of the latest listings. For each verified weekend listing, add a card to `[data-dated-bookings]` and use the same public Eventbrite URL on its flyer and reserve button. Set `data-booking-cutoff` to the listing’s exact online sales cutoff (or event end if that is the only verified cutoff) and `data-booking-event-end` to the end of the event, each with the relevant America/Chicago UTC offset. Keep the visible date and both `time` elements in sync. If online reservations close before the event ends, the card changes to a phone option; after closing, the expired card is removed from view. Add a replacement only after verifying the new dates and link.
+
+Until a holiday event’s public Eventbrite URL is verified, link its flyer to the site’s single-event page rather than a draft or preview. To link a live holiday listing, set the flyer and booking CTA to that exact public URL and ensure the same date-specific expiry/fallback rules apply; keep the individual event detail page accessible.

@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="/assets/site.css">
 
 <script src="/assets/holiday-events.js" defer></script>
+<script src="/assets/eventbrite-bookings.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -37,11 +38,41 @@
  <section class="holiday-teaser" id="weekend-events" aria-labelledby="weekend-title">
   <div><p class="eyebrow eyebrow-rule">Every Friday &amp; Saturday</p><h2 id="weekend-title">Weekend nights.</h2><p><strong>10 pm to 4 am the next morning</strong> (Central Time). These are event times, separate from regular lounge hours.</p></div>
   <div class="actions"><a class="button button-outline" href="tel:+16822178488">Call Luxor for details</a></div>
+  <div class="dated-bookings" data-dated-bookings aria-label="Dated weekend reservations">
+   <article class="dated-booking-card" data-booking-cutoff="2026-12-18T22:00:00-06:00" data-booking-event-end="2026-12-19T04:00:00-06:00" aria-labelledby="weekend-friday-title">
+ <div class="dated-booking-visual">
+  <a class="booking-flyer-link" href="https://www.eventbrite.com/e/friday-night-at-luxor-irving-table-reservations-registration-2006655331113" data-booking-flyer aria-label="Open Friday night reservations on Eventbrite">
+   <img src="/assets/weekend-friday-2026-12.webp" width="1100" height="550" loading="lazy" decoding="async" alt="Luxor Irving Friday Night Table Reservations flyer">
+  </a>
+ </div>
+ <div class="dated-booking-copy">
+  <p class="eyebrow">Table reservations</p>
+  <h3 id="weekend-friday-title">Friday Night at Luxor</h3>
+  <p class="holiday-date"><time datetime="2026-12-18T22:00:00-06:00">Friday, December 18, 2026, 10 pm</time> to <time datetime="2026-12-19T04:00:00-06:00">4 am Saturday, December 19</time> (Central Time)</p>
+  <a class="button weekend-booking-cta" href="https://www.eventbrite.com/e/friday-night-at-luxor-irving-table-reservations-registration-2006655331113" data-booking-link>Reserve on Eventbrite <span aria-hidden="true">↗</span></a>
+  <p class="weekend-booking-note" data-booking-closed hidden>Online reservations for this date have closed. <a href="tel:+16822178488">Call Luxor for details.</a></p>
+ </div>
+</article>
+   <article class="dated-booking-card" data-booking-cutoff="2026-12-19T22:00:00-06:00" data-booking-event-end="2026-12-20T04:00:00-06:00" aria-labelledby="weekend-saturday-title">
+ <div class="dated-booking-visual">
+  <a class="booking-flyer-link" href="https://www.eventbrite.com/e/saturday-night-at-luxor-irving-table-reservations-registration-2006655338134" data-booking-flyer aria-label="Open Saturday night reservations on Eventbrite">
+   <img src="/assets/weekend-saturday-2026-12.webp" width="1100" height="550" loading="lazy" decoding="async" alt="Luxor Irving Saturday Night Table Reservations flyer">
+  </a>
+ </div>
+ <div class="dated-booking-copy">
+  <p class="eyebrow">Table reservations</p>
+  <h3 id="weekend-saturday-title">Saturday Night at Luxor</h3>
+  <p class="holiday-date"><time datetime="2026-12-19T22:00:00-06:00">Saturday, December 19, 2026, 10 pm</time> to <time datetime="2026-12-20T04:00:00-06:00">4 am Sunday, December 20</time> (Central Time)</p>
+  <a class="button weekend-booking-cta" href="https://www.eventbrite.com/e/saturday-night-at-luxor-irving-table-reservations-registration-2006655338134" data-booking-link>Reserve on Eventbrite <span aria-hidden="true">↗</span></a>
+  <p class="weekend-booking-note" data-booking-closed hidden>Online reservations for this date have closed. <a href="tel:+16822178488">Call Luxor for details.</a></p>
+ </div>
+</article>
+  </div>
  </section>
  <p class="holiday-summary holiday-ended" data-events-ended hidden>These holiday events have ended. The flyers and event details are kept below for reference.</p>
  <div class="holiday-grid" data-event-list>
  <article class="holiday-event-card" id="christmas-eve" data-event-end="2026-12-25T04:00-06:00" aria-labelledby="christmas-eve-title">
- <img class="holiday-flyer" src="/assets/christmas-eve-2026.webp" width="1100" height="1100" loading="lazy" decoding="async" alt="Christmas Eve Pajama Party flyer in red and green with holiday ornaments and a reclining model in plaid pajamas">
+ <a class="booking-flyer-link holiday-details-flyer" href="/christmas-eve-2026" aria-label="View Christmas Eve Pajama Party details"><img class="holiday-flyer" src="/assets/christmas-eve-2026.webp" width="1100" height="1100" loading="lazy" decoding="async" alt="Christmas Eve Pajama Party flyer in red and green with holiday ornaments and a reclining model in plaid pajamas"></a>
  <div class="holiday-card-copy">
   <p class="eyebrow" data-event-status>Holiday event</p>
   <h2 id="christmas-eve-title">Christmas Eve Pajama Party</h2>
@@ -56,7 +87,7 @@
   <p class="holiday-reservation-note" data-event-reservation>Event reservation line: (817) 525-5649. For the dated event above only.</p>
  </div>
 </article><article class="holiday-event-card" id="new-years-eve" data-event-end="2027-01-01T04:00-06:00" aria-labelledby="new-years-eve-title">
- <img class="holiday-flyer" src="/assets/new-years-eve-2026.webp" width="1100" height="1100" loading="lazy" decoding="async" alt="New Year’s Eve flyer with gold lettering, fireworks, and a reclining model in gold">
+ <a class="booking-flyer-link holiday-details-flyer" href="/new-years-eve-2026" aria-label="View New Year’s Eve details"><img class="holiday-flyer" src="/assets/new-years-eve-2026.webp" width="1100" height="1100" loading="lazy" decoding="async" alt="New Year’s Eve flyer with gold lettering, fireworks, and a reclining model in gold"></a>
  <div class="holiday-card-copy">
   <p class="eyebrow" data-event-status>Holiday event</p>
   <h2 id="new-years-eve-title">New Year’s Eve</h2>

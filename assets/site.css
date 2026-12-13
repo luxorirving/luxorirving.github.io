@@ -258,3 +258,17 @@ address{font-style:normal;line-height:1.6}
 .home-hero .hero-reel{width:calc(100vw - 12px);padding:14px 8px}
 .home-hero .hero-reel .ig-feature-copy{padding-inline:11px}
 }
+
+.dated-bookings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-column:1/-1;gap:12px;padding-top:3px}
+.dated-booking-card{min-width:0;background:#201824;border:1px solid var(--line)}
+.booking-flyer-link{display:block}
+.booking-flyer-link img{width:100%;height:auto}
+.booking-flyer-link[href]:hover img{filter:brightness(1.09)}
+.booking-flyer-link[href]:focus-visible{outline-offset:-4px}
+.dated-booking-copy{padding:clamp(13px,2vw,23px)}
+.dated-booking-copy h3{font-size:clamp(29px,4vw,52px);margin:6px 0 12px}
+.dated-booking-copy .holiday-date{font-size:13px}
+.weekend-booking-cta{margin-top:13px}
+.weekend-booking-note{margin-top:13px}
+.weekend-booking-note a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:730px){.dated-bookings{grid-template-columns:minmax(0,1fr)}}
