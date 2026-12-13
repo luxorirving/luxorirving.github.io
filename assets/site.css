@@ -237,7 +237,7 @@ address{font-style:normal;line-height:1.6}
 @media(max-width:365px){.mobile-links a{font-size:11px}}
 @media(max-width:300px){.mobile-links a{font-size:10px}.holiday-reservation{padding-inline:10px;font-size:12px}}
 
-.home-hero .home-hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"intro media" "visit media";row-gap:15px;column-gap:clamp(25px,6vw,90px);align-items:start}
+.home-hero .home-hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-rows:auto 1fr;grid-template-areas:"intro media" "visit media";row-gap:15px;column-gap:clamp(25px,6vw,90px);align-items:start}
 .home-hero .hero-copy{grid-area:intro;padding:clamp(4px,2.3vw,34px) 0 0}
 .home-hero h1{font-size:clamp(64px,8.2vw,122px);margin:13px 0 15px}
 .home-hero .hero-copy .actions{margin-top:17px}
@@ -250,8 +250,8 @@ address{font-style:normal;line-height:1.6}
 .home-hero .hero-reel .ig-feature-copy h2{font-size:clamp(36px,4.1vw,58px);margin:6px 0 8px}
 .home-hero .hero-reel .ig-feature-date{margin-top:7px}
 .home-hero .hero-reel .ig-original{margin-top:11px}
-@media(max-width:850px){
-.home-hero .home-hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "visit" "media";gap:14px}
+@media(max-width:1020px){
+.home-hero .home-hero-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"intro" "visit" "media";gap:14px}
 .home-hero .hero-reel{justify-self:center;max-width:550px}
 }
 @media(min-width:346px) and (max-width:475px){
