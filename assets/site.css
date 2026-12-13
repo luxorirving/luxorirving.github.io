@@ -236,3 +236,25 @@ address{font-style:normal;line-height:1.6}
 @media(max-width:730px){.holiday-grid,.holiday-teaser{grid-template-columns:1fr}.mobile-links{gap:6px}}
 @media(max-width:365px){.mobile-links a{font-size:11px}}
 @media(max-width:300px){.mobile-links a{font-size:10px}.holiday-reservation{padding-inline:10px;font-size:12px}}
+
+.home-hero .home-hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"intro media" "visit media";row-gap:15px;column-gap:clamp(25px,6vw,90px);align-items:start}
+.home-hero .hero-copy{grid-area:intro;padding:clamp(4px,2.3vw,34px) 0 0}
+.home-hero h1{font-size:clamp(64px,8.2vw,122px);margin:13px 0 15px}
+.home-hero .hero-copy .actions{margin-top:17px}
+.home-hero .hero-events-link{margin-top:6px;min-height:44px}
+.home-hero .hero-visit-rail{grid-area:visit;margin-top:0;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.home-hero .hero-visit-rail .rail-cell:first-child{display:none}
+.home-hero .hero-visit-rail .rail-cell{min-width:0;min-height:98px;padding:14px clamp(10px,2vw,22px)}
+.home-hero .hero-reel{grid-area:media;display:flex;flex-direction:column;align-items:stretch;gap:12px;width:100%;margin:0;padding:clamp(14px,2.4vw,28px);min-width:0}
+.home-hero .hero-reel .ig-feature-copy{padding:0}
+.home-hero .hero-reel .ig-feature-copy h2{font-size:clamp(36px,4.1vw,58px);margin:6px 0 8px}
+.home-hero .hero-reel .ig-feature-date{margin-top:7px}
+.home-hero .hero-reel .ig-original{margin-top:11px}
+@media(max-width:850px){
+.home-hero .home-hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "visit" "media";gap:14px}
+.home-hero .hero-reel{justify-self:center;max-width:550px}
+}
+@media(min-width:346px) and (max-width:475px){
+.home-hero .hero-reel{width:calc(100vw - 12px);padding:14px 8px}
+.home-hero .hero-reel .ig-feature-copy{padding-inline:11px}
+}
