@@ -7,3 +7,5 @@
 .event-detail-copy .holiday-reservation{margin-right:8px}
 .event-detail-copy>.text-link{display:table;margin-top:13px}
 @media(max-width:730px){.event-detail-shell .holiday-event-card{grid-template-columns:1fr}}
+
+.event-detail [hidden]{display:none!important}
