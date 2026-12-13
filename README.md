@@ -1,1 +1,36 @@
-# Coming soon
+# Luxor Hookah Lounge Irving
+
+Mobile-first, no-build replacement for the existing GitHub Pages site at [www.luxorirving.com](https://www.luxorirving.com). It has four primary pages, a working contact page, a custom 404, locally hosted fonts and artwork, canonical URLs, and LocalBusiness structured data. The site works without JavaScript and does not collect personal information.
+
+## Visible routes
+
+| URL | Purpose |
+| --- | --- |
+| / | Home, business address, and fast call/directions links |
+| /about-us | Lounge overview and visit questions; replaces the empty legacy page |
+| /location-map | Visit information, a map, and directions |
+| /contact-us | Official phone and seating inquiries; fixes a legacy 404 |
+| /location-map-frame.html | Existing direct map embed permalink |
+| /robots.txt and /sitemap.xml | Search discovery |
+| /404.html | Navigation recovery for a mistyped URL |
+
+HTML files keep the same GitHub Pages extensionless routing convention as the prior site. A local server may require the .html suffix unless it enables clean URLs.
+
+## Publish without disturbing the custom domain
+
+1. Start with an up-to-date checkout of https://github.com/luxorirving/luxorirving.github.io. The redesign was prepared against main at commit cc58ded803f48c046585e12c3254c288c80d4765. If main advanced, review the incoming edits before copying these files over.
+2. Create a review branch. Unzip the files into the checkout root. Include `CNAME`, `.nojekyll` and all of `assets/`. Do not change GitHub Pages settings, DNS, or the existing `www.luxorirving.com` CNAME.
+3. Review the diff, open a pull request and merge after approval. The existing GitHub Pages deployment uses main. Check the Pages deployment result rather than assuming the merge published successfully.
+4. Test `https://www.luxorirving.com/` and the three linked extensionless routes on a phone. Test the verified call and directions actions and both hosts' HTTPS behavior. Then verify the sitemap in Search Console and request reindexing for the fixed pages. Roll back by reverting the merge if needed; leave CNAME and DNS in place.
+
+[GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) and [custom domains](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+
+## Content notes for future edits
+
+- The address and phone match the Irving venue's old site and Maps listing. The Maps link targets the existing place ID. The linked Instagram account is @luxor_irvinghookahlounge.
+- Call ahead is the current hours and seating guidance. Publish exact hours, menus, special offers, and eligibility/entry policies only after business-owner confirmation. Update Google Business Profile and the website together once approved; add verified hours to structured data then.
+- There is no verified reservation engine. Call links ask about availability rather than claiming to reserve a table.
+- The home mood image is AI-generated illustration, not a photograph of the venue. The DJ mixing-console photo is illustrative stock, not a depiction of an event at Luxor: [Yan Krukau / Pexels](https://www.pexels.com/photo/a-close-up-shot-of-an-audio-mixer-9005509/), [Pexels license](https://www.pexels.com/license/).
+- The Anubis mark is a high-resolution recreation of the current [Luxor Irving Instagram profile mark](https://www.instagram.com/luxor_irvinghookahlounge/). The site uses compressed WebP variants, a small PNG favicon and a high-resolution logo in business structured data.
+- This version links to Luxor’s official Instagram for announcements. No event flyers, expired promotions, or unverified venue photos were republished.
+- Maps appears as an embedded Google map only on the Visit page. Directions and phone links work without that embed. Font license files are in `assets/`.
