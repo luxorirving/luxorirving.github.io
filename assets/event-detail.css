@@ -1,0 +1,9 @@
+.event-detail .event-back{margin:0 0 17px}
+.event-detail .holiday-heading h1{font-size:clamp(53px,7.6vw,108px)}
+.event-detail-shell{margin-top:clamp(19px,4vw,47px)}
+.event-detail-shell .holiday-event-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start;gap:0}
+.event-detail-shell .holiday-flyer{width:100%;height:auto}
+.event-detail-copy address{font-size:14px;color:var(--foreground);margin-top:15px}
+.event-detail-copy .holiday-reservation{margin-right:8px}
+.event-detail-copy>.text-link{display:table;margin-top:13px}
+@media(max-width:730px){.event-detail-shell .holiday-event-card{grid-template-columns:1fr}}
