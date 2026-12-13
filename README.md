@@ -28,9 +28,9 @@ HTML files keep the same GitHub Pages extensionless routing convention as the pr
 ## Content notes for future edits
 
 - The address and phone match the Irving venue's old site and Maps listing. The Maps link targets the existing place ID. The linked Instagram account is @luxor_irvinghookahlounge.
-- Call ahead is the current hours and seating guidance. Publish exact hours, menus, special offers, and eligibility/entry policies only after business-owner confirmation. Update Google Business Profile and the website together once approved; add verified hours to structured data then.
+- Regular hours confirmed by the owner: Sun–Thu 6 pm–3 am and Fri–Sat 6 pm–4 am, with closing times the next morning. The Home and Visit pages and LocalBusiness structured data show the same hours. Call for holiday hours and seating. Update the website, structured data, and Google Business Profile together if hours change.
 - There is no verified reservation engine. Call links ask about availability rather than claiming to reserve a table.
 - The home mood image is AI-generated illustration, not a photograph of the venue. The DJ mixing-console photo is illustrative stock, not a depiction of an event at Luxor: [Yan Krukau / Pexels](https://www.pexels.com/photo/a-close-up-shot-of-an-audio-mixer-9005509/), [Pexels license](https://www.pexels.com/license/).
 - The Anubis mark is a high-resolution recreation of the current [Luxor Irving Instagram profile mark](https://www.instagram.com/luxor_irvinghookahlounge/). The site uses compressed WebP variants, a small PNG favicon and a high-resolution logo in business structured data.
-- This version links to Luxor’s official Instagram for announcements. No event flyers, expired promotions, or unverified venue photos were republished.
+- The homepage links to Luxor’s official Instagram and shows three clearly dated archived posts through Instagram’s native embeds. The first image loads when the visitor reaches the gallery, and the other two load only on request. Artwork remains hosted by Instagram, and direct Instagram links are always available.
 - Maps appears as an embedded Google map only on the Visit page. Directions and phone links work without that embed. Font license files are in `assets/`.

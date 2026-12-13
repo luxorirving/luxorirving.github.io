@@ -163,3 +163,36 @@ address{font-style:normal;line-height:1.6}
 
 .brand .profile-mark{width:44px;height:44px;object-fit:cover;border-radius:9px;border:1px solid #6d4655;background:#1a1720}
 @media(max-width:730px){.brand .profile-mark{width:35px;height:35px;border-radius:7px}}
+
+.ig-archive{margin-block:-10px clamp(58px,8vw,112px)}
+.ig-archive-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:34px;align-items:end;margin-bottom:26px}
+.ig-archive-head .eyebrow{margin-bottom:12px}
+.ig-archive-head h2{font-size:clamp(49px,6vw,89px)}
+.ig-archive-head p:not(.eyebrow){color:var(--muted);font-size:14px;max-width:44ch}
+.ig-archive-head .text-link{margin-top:7px}
+.ig-archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.ig-archive-card{background:radial-gradient(ellipse at 100% 0%,#3b2946,transparent 66%),#251d2f;border:1px solid var(--line);min-width:0}
+.ig-card-intro{padding:20px 18px}
+.ig-card-intro .eyebrow{font-size:9px;letter-spacing:.19em}
+.ig-card-intro h3{font-size:clamp(30px,3.1vw,47px);margin:10px 0 6px}
+.ig-card-note{color:var(--muted);font-size:13px}
+.ig-card-links{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:17px}
+.ig-card-links .button{font-family:inherit;cursor:pointer;min-height:44px;padding-inline:11px}
+.ig-card-links .text-link{min-height:44px;margin-top:0}
+.ig-post-toggle[hidden],.ig-post-panel[hidden]{display:none}
+.ig-post-panel{padding:0 9px 9px}
+.ig-post-panel iframe{border:0;border-radius:4px;display:block;width:100%;height:clamp(410px,calc(33vw + 91px),535px);background:#fff}
+@media(max-width:1050px){.ig-archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ig-post-panel iframe{height:clamp(417px,calc(47vw + 82px),530px)}}
+@media(max-width:780px){.ig-archive-head,.ig-archive-grid{grid-template-columns:1fr;gap:12px}.ig-post-panel iframe{height:clamp(370px,calc(90vw + 68px),535px)}}
+
+.opening-hours{display:grid;gap:4px;width:100%;margin:0}
+.opening-hours div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:6px 12px}
+.opening-hours dt{font-weight:800}
+.opening-hours dd{margin:0;white-space:nowrap}
+.hours-note{color:var(--muted);font-size:11px;line-height:1.47}
+.hours-note a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.visit-hours{width:100%;margin-top:6px;padding-top:18px;border-top:1px solid var(--line)}
+.visit-hours h2{font-size:clamp(31px,3.2vw,44px);margin-bottom:12px}
+.visit-hours .opening-hours{font-size:14px;line-height:1.48}
+.visit-hours .hours-note{margin-top:11px}
+@media(max-width:355px){.info-rail .opening-hours div{grid-template-columns:1fr;gap:0}.info-rail .opening-hours{gap:6px}}
