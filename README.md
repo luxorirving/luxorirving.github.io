@@ -10,6 +10,7 @@ Mobile-first, no-build replacement for the existing GitHub Pages site at [www.lu
 | /about-us | Lounge overview and visit questions; replaces the empty legacy page |
 | /location-map | Visit information, a map, and directions |
 | /contact-us | Official phone and seating inquiries; fixes a legacy 404 |
+| /events | Dated event flyers, lineup, time and event-specific reservations |
 | /location-map-frame.html | Existing direct map embed permalink |
 | /robots.txt and /sitemap.xml | Search discovery |
 | /404.html | Navigation recovery for a mistyped URL |
@@ -34,3 +35,7 @@ HTML files keep the same GitHub Pages extensionless routing convention as the pr
 - The Anubis mark is a high-resolution recreation of the current [Luxor Irving Instagram profile mark](https://www.instagram.com/luxor_irvinghookahlounge/). The site uses compressed WebP variants, a small PNG favicon and a high-resolution logo in business structured data.
 - The homepage features one official Reel after the hero and one archived photo later on. Both use Instagram’s responsive SDK, loaded only when a supported mobile or desktop viewport approaches the first embed. The site does not rehost Instagram media. Very narrow screens, blocked scripts and other past posts use direct Instagram links.
 - Maps appears as an embedded Google map only on the Visit page. Directions and phone links work without that embed. Font license files are in `assets/`.
+
+### Updating events
+
+Each holiday event uses a dated flyer and Central Time ISO start/end values, including the next morning. The Home teaser hides each event after its end, then hides itself when none remain. The Events page becomes an archive and hides event-only reservation actions after the cutoff; fresh HTML without JavaScript shows the dates and labels reservations as event-only. Keep the normal venue phone separate from this holiday event line. Add upcoming events only after the organizer or venue owner confirms details and supplies approved media.
