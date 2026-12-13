@@ -1,0 +1,20 @@
+.luxor-privacy-links{display:flex;align-items:center;flex-wrap:wrap;gap:0 18px;margin-top:10px;color:var(--muted,#c9b9c3);font-size:12px}
+.luxor-privacy-links a{display:inline-flex;align-items:center;min-height:36px;text-decoration:underline;text-underline-offset:4px}
+.luxor-privacy-page .privacy-copy{max-width:72ch;display:grid;gap:18px}
+.luxor-privacy-page h1{font-size:clamp(54px,8.2vw,107px)}
+.luxor-privacy-page h2{font-size:clamp(30px,4.4vw,55px);margin-top:14px}
+.luxor-privacy-page p,.luxor-privacy-page li{color:var(--muted,#c9b9c3)}
+.luxor-privacy-page ul{margin:0;padding-left:19px}
+.luxor-privacy-page a:not(.button){text-decoration:underline;text-underline-offset:4px}
+.luxor-analytics-panel{position:fixed;z-index:16;right:14px;bottom:16px;width:min(415px,calc(100% - 28px));padding:14px 15px;color:#f5e8dc;background:#2a2133;border:1px solid #a48090;box-shadow:0 12px 37px #0009}
+.luxor-analytics-panel h2{font:800 16px/1.2 Manrope,system-ui,sans-serif;letter-spacing:0;margin:0 0 6px}
+.luxor-analytics-panel p{font-size:12px;line-height:1.42;color:#ded0d1;margin:0 0 9px}
+.luxor-analytics-panel a{color:#edb88b;text-decoration:underline;text-underline-offset:3px}
+.luxor-consent-actions{display:flex;flex-wrap:wrap;gap:7px}
+.luxor-consent-actions button,.luxor-consent-reset{min-height:44px;padding:5px 10px;border:1px solid #b08d9b;border-radius:0;background:transparent;color:#f5e8dc;font:800 12px/1.25 Manrope,system-ui,sans-serif;cursor:pointer}
+.luxor-consent-actions button:hover,.luxor-consent-reset:hover{background:#493548}
+.luxor-consent-actions button:disabled{cursor:not-allowed;opacity:.65}
+.luxor-consent-reset{margin-top:7px;border-color:transparent;text-decoration:underline;text-underline-offset:3px}
+.luxor-consent-actions button:focus-visible,.luxor-consent-reset:focus-visible,.luxor-analytics-panel h2:focus-visible{outline:2px solid #edb88b;outline-offset:3px}
+.luxor-analytics-panel[hidden],.luxor-analytics-panel [hidden]{display:none!important}
+@media(max-width:730px){.luxor-analytics-panel{right:10px;bottom:calc(64px + env(safe-area-inset-bottom));width:min(415px,calc(100% - 20px))}}

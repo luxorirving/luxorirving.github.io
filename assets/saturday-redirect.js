@@ -45,6 +45,18 @@
       // The direct Events link on the page stays usable even if the lookup fails.
     } finally {
       window.clearTimeout(timeout);
+      try {
+        const outcome = destination === fallback ? 'fallback' : 'handoff';
+        if (window.luxorAnalytics) window.luxorAnalytics.recordQr(outcome);
+        else if (outcome === 'fallback' && navigator.globalPrivacyControl !== true &&
+          window.location.protocol === 'https:' && ['luxorirving.com', 'www.luxorirving.com'].includes(window.location.hostname) &&
+          localStorage.getItem('luxor.analytics.preference.v1') === 'allow') {
+          // Save only a short-lived signal for the same-site Events page when the tag code has not initialized.
+          sessionStorage.setItem('luxor.analytics.qr-fallback.v1', String(Date.now()));
+        }
+      } catch {
+        // Analytics never blocks the QR destination.
+      }
       window.location.replace(destination);
     }
   })();

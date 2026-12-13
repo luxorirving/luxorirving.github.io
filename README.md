@@ -57,3 +57,10 @@ For a new Saturday after confirming the date, venue, actual online booking cutof
 1. Update or add the dated Saturday card under `[data-dated-bookings]` in `events.html`. Add `data-saturday-booking` to the verified Saturday card only, and `data-booking-start` to its start `<time>`. Dates must use an explicit Chicago UTC offset (usually `-06:00` in winter and `-05:00` in summer). Leave the offline event end in `data-booking-event-end` and the actual online cutoff in `data-booking-cutoff`.
 2. Put the same exact public Eventbrite URL on `[data-booking-flyer]` and `[data-booking-link]` in that card. Don’t mark a draft, Friday, canceled or sold-out event. Once a verified card is no longer bookable, remove its `data-saturday-booking` marker if the online cutoff hasn’t already passed.
 3. Verify both the live Saturday card and the permanent URL. The short route chooses the nearest eligible local Saturday, forwards in the same tab, and sends visitors to `/events#weekend-events` if the card is missing, ambiguous, invalid or past cutoff. Do not change the QR destination.
+
+
+### Optional analytics
+
+The site uses the direct GA4 web stream `G-N0CDYWZTVL`, not Google Tag Manager. Before a visitor allows optional analytics, load no Google Analytics code and save only the visitor's preference. Enhanced measurement is off in the stream. Keep advertising consent denied, Google signals off, ad personalization off, and automatic page views off. The code sends one manual page view with a recognized canonical route and, where available, an allowlisted referral origin. It sends only the fixed event names in `assets/luxor-analytics.js` and never sends a phone number or outbound link as a custom parameter.
+
+The Saturday QR never waits for analytics. With prior consent a handoff is best-effort before navigating; its same-site fallback can be counted once on the Events page. Treat clicks and QR outcomes as interaction counts, not bookings. Keep the privacy page and footer settings accessible; do not add Google Tag Manager, other measurement IDs or tracking that bypasses the opt-in.
