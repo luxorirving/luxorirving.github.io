@@ -46,3 +46,14 @@ Each holiday event uses a dated flyer and Central Time ISO start/end values, inc
 Publish only date-specific links verified as public on Eventbrite. The recurring Friday/Saturday schedule is independent of the latest listings. For each verified weekend listing, add a card to `[data-dated-bookings]` and use the same public Eventbrite URL on its flyer and reserve button. Set `data-booking-cutoff` to the listing’s exact online sales cutoff (or event end if that is the only verified cutoff) and `data-booking-event-end` to the end of the event, each with the relevant America/Chicago UTC offset. Keep the visible date and both `time` elements in sync. If online reservations close before the event ends, the card changes to a phone option; after closing, the expired card is removed from view. Add a replacement only after verifying the new dates and link.
 
 Until a holiday event’s public Eventbrite URL is verified, link its flyer to the site’s single-event page rather than a draft or preview. To link a live holiday listing, set the flyer and booking CTA to that exact public URL and ensure the same date-specific expiry/fallback rules apply; keep the individual event detail page accessible.
+
+
+### Permanent Saturday QR
+
+The permanent flyer URL is `https://www.luxorirving.com/saturday` (not an Eventbrite short link). It is a noindex GitHub Pages route and does not need updating or a paid redirect service. The short route reads the live `/events` HTML, not a second event list.
+
+For a new Saturday after confirming the date, venue, actual online booking cutoff and public bookable Eventbrite listing:
+
+1. Update or add the dated Saturday card under `[data-dated-bookings]` in `events.html`. Add `data-saturday-booking` to the verified Saturday card only, and `data-booking-start` to its start `<time>`. Dates must use an explicit Chicago UTC offset (usually `-06:00` in winter and `-05:00` in summer). Leave the offline event end in `data-booking-event-end` and the actual online cutoff in `data-booking-cutoff`.
+2. Put the same exact public Eventbrite URL on `[data-booking-flyer]` and `[data-booking-link]` in that card. Don’t mark a draft, Friday, canceled or sold-out event. Once a verified card is no longer bookable, remove its `data-saturday-booking` marker if the online cutoff hasn’t already passed.
+3. Verify both the live Saturday card and the permanent URL. The short route chooses the nearest eligible local Saturday, forwards in the same tab, and sends visitors to `/events#weekend-events` if the card is missing, ambiguous, invalid or past cutoff. Do not change the QR destination.
