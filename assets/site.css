@@ -272,3 +272,20 @@ address{font-style:normal;line-height:1.6}
 .weekend-booking-note{margin-top:13px}
 .weekend-booking-note a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:730px){.dated-bookings{grid-template-columns:minmax(0,1fr)}}
+
+/* Homepage reservations: render only when the Events hub lists an active online booking. */
+.home-hero h1{font-size:clamp(52px,7vw,103px);line-height:.91}
+.home-hero .hero-tagline{font:italic 500 clamp(24px,3.2vw,39px)/1.16 var(--display);color:var(--accent);margin:0 0 10px}
+[data-home-reserve][hidden]{display:none!important}
+.home-reserve-button{white-space:normal}
+#reserve-a-table{scroll-margin-top:12px}
+.booking-guide{font-size:13px;color:var(--muted);max-width:45ch;margin-top:8px}
+@media(max-width:730px){
+ .home-hero h1{font-size:clamp(41px,11.7vw,70px)}
+ .home-sticky-actions.has-open-reservations{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .home-sticky-actions.has-open-reservations .button{gap:4px;padding-inline:5px;font-size:11px;line-height:1.16}
+ .home-sticky-actions.has-open-reservations .button-icon{width:15px;height:15px}
+}
+@media(max-width:380px){
+ .home-sticky-actions.has-open-reservations .button-icon{display:none}
+}
