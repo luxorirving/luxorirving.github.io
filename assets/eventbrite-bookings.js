@@ -35,6 +35,8 @@
         }
         link.hidden = closed;
       }
+      const openNote = card.querySelector('[data-booking-open-only]');
+      if (openNote) openNote.hidden = closed;
       const fallback = card.querySelector('[data-booking-closed]');
       if (fallback) fallback.hidden = !closed || ended;
       if (!closed) next = Math.min(next, cutoff);
